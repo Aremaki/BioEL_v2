@@ -313,8 +313,8 @@ Entity linking performance is reported using Recall@1 with bootstrap confidence 
 | GENRE / Llama-8B | 75.0 ± 0.9 | 73.8 ± 4.0 | 61.7 ± 2.5 | 63.2 ± 2.5 | 68.3 ± 2.2 |
 | **Generative Collective BEL (LongBEL)** ||||| |
 | LongBEL-1B | 77.6 ± 0.9 | 74.5 ± 3.7 | 59.8 ± 2.5 | 61.9 ± 2.4 | 66.6 ± 2.1 |
-| LongBEL-8B | <u>79.3 ± 0.8</u> | 74.9 ± 4.0 | <u>62.0 ± 2.6</u> | 63.6 ± 2.1 | 69.0 ± 2.1 |
-| LongBEL-1B + Ensemble | 79.1 ± 0.8 | <u>77.2 ± 3.0</u> | 62.3 ± 2.4 | <u>64.7 ± 2.2</u> | <u>69.7 ± 2.1</u> |
+| LongBEL-8B | <u>79.3 ± 0.8</u> | 74.9 ± 4.0 | 62.0 ± 2.6 | 63.6 ± 2.1 | 69.0 ± 2.1 |
+| LongBEL-1B + Ensemble | 79.1 ± 0.8 | <u>77.2 ± 3.0</u> | <u>62.3 ± 2.4</u>  | <u>64.7 ± 2.2</u> | <u>69.7 ± 2.1</u> |
 | LongBEL-8B + Ensemble | **80.6 ± 0.8** | **77.6 ± 3.0** | **63.6 ± 2.5** | **65.8 ± 2.2** | **71.0 ± 2.0** |
 
 ## Computing Resources
